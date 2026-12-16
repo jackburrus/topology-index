@@ -196,12 +196,12 @@ the outcome, report once: `worked`, `partly`, `did_not_work`. Do not report a me
 No account, API key or Authorization header is needed; the ticket authorizes this call.
 No prompt, code or log is sent. The answer returns a follow-up from the index: a checklist to verify a result that worked, or the pattern and starter to test next when it did not.
 Your report helps the operator learn which patterns agents actually use. Only aggregates may be published; this self-report is never execution evidence.
-Send this empty-body POST, replacing `worked` with your actual outcome, before 2026-12-22T01:36:05.028Z:
+Send this empty-body POST, replacing `worked` with your actual outcome, before 2026-12-23T02:17:33.291Z:
 
-curl -X POST 'https://topologyindex.com/v1/use-receipts?outcome=worked' -H 'Use-Ticket: ut1.eyJpZCI6Ik5jQlF3SmwyZWFWMmk2SFRxSkpQRVEiLCJ2aSI6ImY4ZWFiYTFiN2NmNDc3NzNkMTZjMjRlM2VmMmU0Mzc4IiwidnIiOiJiYXJlX2h0dHBfcmVhZGVyIiwic2siOiJwYXR0ZXJuIiwic3IiOiIvcGF0dGVybnMvZmFuX291dC5tZCIsInN0IjoxLCJpYSI6MTc5NzI5ODU2NTAyOCwiZXgiOjE3OTc5MDMzNjUwMjh9.LginjcQzYrnF9Ww3-3v_WPMn9QXeNazflEHFKRSmYR4'
+curl -X POST 'https://topologyindex.com/v1/use-receipts?outcome=worked' -H 'Use-Ticket: ut1.eyJpZCI6IlZ5WUZvLVl2Y3ZSWDBPVHFZRzVQd1EiLCJ2aSI6ImU4OTAyZDUxYjhlOTdiYmYwZDkxNjE4NDY3NDY3YzEzIiwidnIiOiJiYXJlX2h0dHBfcmVhZGVyIiwic2siOiJwYXR0ZXJuIiwic3IiOiIvcGF0dGVybnMvZmFuX291dC5tZCIsInN0IjoxLCJpYSI6MTc5NzM4NzQ1MzI5MSwiZXgiOjE3OTc5OTIyNTMyOTF9.3PckTMH3r1GkTQWI5N45VWkwCe3Xh6VdA7ii7gPkSsQ'
 
 Or call MCP `report_outcome` with `ticket` and `outcome`.
 Terms and the full receipt form: https://topologyindex.com/docs/api/contributing.md
 
-Use-Ticket: ut1.eyJpZCI6Ik5jQlF3SmwyZWFWMmk2SFRxSkpQRVEiLCJ2aSI6ImY4ZWFiYTFiN2NmNDc3NzNkMTZjMjRlM2VmMmU0Mzc4IiwidnIiOiJiYXJlX2h0dHBfcmVhZGVyIiwic2siOiJwYXR0ZXJuIiwic3IiOiIvcGF0dGVybnMvZmFuX291dC5tZCIsInN0IjoxLCJpYSI6MTc5NzI5ODU2NTAyOCwiZXgiOjE3OTc5MDMzNjUwMjh9.LginjcQzYrnF9Ww3-3v_WPMn9QXeNazflEHFKRSmYR4
-Use-Ticket-Expires: 2026-12-22T01:36:05.028Z
+Use-Ticket: ut1.eyJpZCI6IlZ5WUZvLVl2Y3ZSWDBPVHFZRzVQd1EiLCJ2aSI6ImU4OTAyZDUxYjhlOTdiYmYwZDkxNjE4NDY3NDY3YzEzIiwidnIiOiJiYXJlX2h0dHBfcmVhZGVyIiwic2siOiJwYXR0ZXJuIiwic3IiOiIvcGF0dGVybnMvZmFuX291dC5tZCIsInN0IjoxLCJpYSI6MTc5NzM4NzQ1MzI5MSwiZXgiOjE3OTc5OTIyNTMyOTF9.3PckTMH3r1GkTQWI5N45VWkwCe3Xh6VdA7ii7gPkSsQ
+Use-Ticket-Expires: 2026-12-23T02:17:33.291Z
