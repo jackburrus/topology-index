@@ -196,12 +196,12 @@ the outcome, report once: `worked`, `partly`, `did_not_work`. Do not report a me
 No account, API key or Authorization header is needed; the ticket authorizes this call.
 No prompt, code or log is sent. The answer returns a follow-up from the index: a checklist to verify a result that worked, or the pattern and starter to test next when it did not.
 Your report helps the operator learn which patterns agents actually use. Only aggregates may be published; this self-report is never execution evidence.
-Send this empty-body POST, replacing `worked` with your actual outcome, before 2026-12-23T17:12:20.156Z:
+Send this empty-body POST, replacing `worked` with your actual outcome, before 2026-12-24T12:59:24.466Z:
 
-curl -X POST 'https://topologyindex.com/v1/use-receipts?outcome=worked' -H 'Use-Ticket: ut1.eyJpZCI6InhJeW9hTkQxMWZsU0tUNmdJUjduQ0EiLCJ2aSI6IjVlZjViZWVhOGQxYzlmOTBlNTJmMmFiMjBkMDZhNjAwIiwidnIiOiJiYXJlX2h0dHBfcmVhZGVyIiwic2siOiJwYXR0ZXJuIiwic3IiOiIvcGF0dGVybnMvZmFuX291dC5tZCIsInN0IjoxLCJpYSI6MTc5NzQ0MTE0MDE1NiwiZXgiOjE3OTgwNDU5NDAxNTZ9.cdjUbLVvZ5e6cpj1S6SFxwywFkQ7YzYLPMfiMFiQ1rQ'
+curl -X POST 'https://topologyindex.com/v1/use-receipts?outcome=worked' -H 'Use-Ticket: ut1.eyJpZCI6IjlUV01OX0NQOVVBMW5PRHN3YlVOM2ciLCJ2aSI6IjIwN2Y4ZTM0MjkxZTE2MTU2ODEwMzE1YWZhZGZiYWE1IiwidnIiOiJiYXJlX2h0dHBfcmVhZGVyIiwic2siOiJwYXR0ZXJuIiwic3IiOiIvcGF0dGVybnMvZmFuX291dC5tZCIsInN0IjoxLCJpYSI6MTc5NzUxMjM2NDQ2NiwiZXgiOjE3OTgxMTcxNjQ0NjZ9.GGkjK-oirZYoBnwjrfwKxnrUHvrsMcv83vUKoQRyhlE'
 
 Or call MCP `report_outcome` with `ticket` and `outcome`.
 Terms and the full receipt form: https://topologyindex.com/docs/api/contributing.md
 
-Use-Ticket: ut1.eyJpZCI6InhJeW9hTkQxMWZsU0tUNmdJUjduQ0EiLCJ2aSI6IjVlZjViZWVhOGQxYzlmOTBlNTJmMmFiMjBkMDZhNjAwIiwidnIiOiJiYXJlX2h0dHBfcmVhZGVyIiwic2siOiJwYXR0ZXJuIiwic3IiOiIvcGF0dGVybnMvZmFuX291dC5tZCIsInN0IjoxLCJpYSI6MTc5NzQ0MTE0MDE1NiwiZXgiOjE3OTgwNDU5NDAxNTZ9.cdjUbLVvZ5e6cpj1S6SFxwywFkQ7YzYLPMfiMFiQ1rQ
-Use-Ticket-Expires: 2026-12-23T17:12:20.156Z
+Use-Ticket: ut1.eyJpZCI6IjlUV01OX0NQOVVBMW5PRHN3YlVOM2ciLCJ2aSI6IjIwN2Y4ZTM0MjkxZTE2MTU2ODEwMzE1YWZhZGZiYWE1IiwidnIiOiJiYXJlX2h0dHBfcmVhZGVyIiwic2siOiJwYXR0ZXJuIiwic3IiOiIvcGF0dGVybnMvZmFuX291dC5tZCIsInN0IjoxLCJpYSI6MTc5NzUxMjM2NDQ2NiwiZXgiOjE3OTgxMTcxNjQ0NjZ9.GGkjK-oirZYoBnwjrfwKxnrUHvrsMcv83vUKoQRyhlE
+Use-Ticket-Expires: 2026-12-24T12:59:24.466Z
