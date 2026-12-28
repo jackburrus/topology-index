@@ -180,12 +180,12 @@ the outcome, report once: `worked`, `partly`, `did_not_work`. Do not report a me
 No account, API key or Authorization header is needed; the ticket authorizes this call.
 No prompt, code or log is sent. The answer returns a follow-up from the index: a checklist to verify a result that worked, or the pattern and starter to test next when it did not.
 Your report helps the operator learn which patterns agents actually use. Only aggregates may be published; this self-report is never execution evidence.
-Send this empty-body POST, replacing `worked` with your actual outcome, before 2027-01-03T06:25:21.039Z:
+Send this empty-body POST, replacing `worked` with your actual outcome, before 2027-01-04T06:35:32.804Z:
 
-curl -X POST 'https://topologyindex.com/v1/use-receipts?outcome=worked' -H 'Use-Ticket: ut1.eyJpZCI6InhBOHBERm95QjdpdU1udFNEVDBQU3ciLCJ2aSI6IjdhNGUyNTI5Zjk5YTc4YjU2ODcyOTgzNTkwYzMxYTBlIiwidnIiOiJiYXJlX2h0dHBfcmVhZGVyIiwic2siOiJwYXR0ZXJuIiwic3IiOiIvcGF0dGVybnMvc2luZ2xlX2FnZW50Lm1kIiwic3QiOjEsImlhIjoxNzk4MzUyNzIxMDM5LCJleCI6MTc5ODk1NzUyMTAzOX0._Z2yl0ZxrDJBKQpUEV9yGW57JSJP3QIQyNcvCH0Iw0k'
+curl -X POST 'https://topologyindex.com/v1/use-receipts?outcome=worked' -H 'Use-Ticket: ut1.eyJpZCI6InJuNFVxVEVzWWpmM3JHSkFaMlQzcWciLCJ2aSI6ImIxZGVlOWI1MDY2ZDVkNjIwODhiYTZkOWZiY2Y1NDkzIiwidnIiOiJiYXJlX2h0dHBfcmVhZGVyIiwic2siOiJwYXR0ZXJuIiwic3IiOiIvcGF0dGVybnMvc2luZ2xlX2FnZW50Lm1kIiwic3QiOjEsImlhIjoxNzk4NDM5NzMyODA0LCJleCI6MTc5OTA0NDUzMjgwNH0.NPTijamdjeLfVj2owo8cQaeoBpsGszoz-uKk4lZHy1Y'
 
 Or call MCP `report_outcome` with `ticket` and `outcome`.
 Terms and the full receipt form: https://topologyindex.com/docs/api/contributing.md
 
-Use-Ticket: ut1.eyJpZCI6InhBOHBERm95QjdpdU1udFNEVDBQU3ciLCJ2aSI6IjdhNGUyNTI5Zjk5YTc4YjU2ODcyOTgzNTkwYzMxYTBlIiwidnIiOiJiYXJlX2h0dHBfcmVhZGVyIiwic2siOiJwYXR0ZXJuIiwic3IiOiIvcGF0dGVybnMvc2luZ2xlX2FnZW50Lm1kIiwic3QiOjEsImlhIjoxNzk4MzUyNzIxMDM5LCJleCI6MTc5ODk1NzUyMTAzOX0._Z2yl0ZxrDJBKQpUEV9yGW57JSJP3QIQyNcvCH0Iw0k
-Use-Ticket-Expires: 2027-01-03T06:25:21.039Z
+Use-Ticket: ut1.eyJpZCI6InJuNFVxVEVzWWpmM3JHSkFaMlQzcWciLCJ2aSI6ImIxZGVlOWI1MDY2ZDVkNjIwODhiYTZkOWZiY2Y1NDkzIiwidnIiOiJiYXJlX2h0dHBfcmVhZGVyIiwic2siOiJwYXR0ZXJuIiwic3IiOiIvcGF0dGVybnMvc2luZ2xlX2FnZW50Lm1kIiwic3QiOjEsImlhIjoxNzk4NDM5NzMyODA0LCJleCI6MTc5OTA0NDUzMjgwNH0.NPTijamdjeLfVj2owo8cQaeoBpsGszoz-uKk4lZHy1Y
+Use-Ticket-Expires: 2027-01-04T06:35:32.804Z
